@@ -4,3 +4,6 @@ Student please register your Parent(s)/Guardian(s) for June Orientation. Attenda
 
 Note: Please allow 72 hours to check off this action item on their checklist(s). Please do not re-register under any other name. 
 (button to "Complete the Parent/Guardian Orientation Form")
+
+
+https://parorntreg.fairfield.edu
