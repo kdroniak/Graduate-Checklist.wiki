@@ -1,3 +1,9 @@
+Production Test: https://stuchecklist.fairfield.edu 
+Teddy.Roosevelt
+Spring2018
+
+ALL IN https://stuchecklist-dev.apps.fairfield.edu (test env.)
+
 Class of 2022 (F)
 hosokawa.sophia   Stags2022
 
