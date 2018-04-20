@@ -1,0 +1,2 @@
+You should contact your adviser or department coordinator before you arrive to discuss program specific expectations and requirements. Be sure to discuss which classes you will be taking and the long-term requirements for your program. 
+ Your academic advisor is listed on your acceptance letter. If you are having trouble finding your advisor, please email orientation@fairfield.edu
