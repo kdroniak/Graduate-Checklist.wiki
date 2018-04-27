@@ -2,7 +2,7 @@
 
 Dear [Michelle],
 
-Welcome to Fairfield University! The Office of Student Engagement is excited to welcome you to campus for Grad Stag Day on Saturday, August 25, 2018. This one-day program is intended to help familiarize you with the different experiences and resources you will encounter at Fairfield University. We know that transitioning to a new environment comes with many questions, so we have included in this email some important information regarding the upcoming date. We hope this helps provide more information leading up to our Grad Stag Day. 
+Welcome to Fairfield University! The Office of Student Engagement is excited to welcome you to campus for Grad Stag Day on Saturday, August 25, 2018 from 10:30a.m. to approximately 3:00p.m. This one-day program is intended to help familiarize you with the different experiences and resources you will encounter at Fairfield University. We know that transitioning to a new environment comes with many questions, so we have included in this email some important information regarding the upcoming date. We hope this helps provide more information leading up to our Grad Stag Day. 
 CONFIRMATION EMAIL & IMPORTANT INFORMATION
 CHECK-IN: 9:45 - 10:30 a.m. 
 LOCATION: Kelley Center
