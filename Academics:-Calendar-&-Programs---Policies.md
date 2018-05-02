@@ -1,5 +1,5 @@
 Calendar:
-Never miss another event! Fairfield University's academic calendar is available online for your convenience.
+Fairfield University's academic calendar is available online for your convenience.
 button to "View the Academic Calendar"
 
 Policies:
