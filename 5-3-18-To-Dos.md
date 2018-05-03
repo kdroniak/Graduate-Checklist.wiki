@@ -10,7 +10,7 @@
 4. New Student Guide -- Change to Graduate Student Life & Resources -- link to https://www.fairfield.edu/graduate/student-life-and-resources/ 
 
 5. Add to stuinfo confirmation page: 
-If your information is not correct, please send an email to registrar@fairfield.edu with the correct information. This item will not be satisfied until the Registrar's Office has updated your information in the system. Please use the checklist at a later date to see if your information has been updated. If you can confirm the new information, the item will be satisfied. 
+If your information is not correct, please send an email to registrar@fairfield.edu with the correct information.
 
 6. Studemo - first/last name not populating, can't submit 
 
