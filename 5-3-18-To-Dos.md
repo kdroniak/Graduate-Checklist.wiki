@@ -14,7 +14,8 @@ If your information is not correct, please send an email to registrar@fairfield.
 
 6. Studemo - first/last name not populating, can't submit 
 
-7. Financing & Paying - go to this wiki page for the edited text. 
+7. Financing & Paying - revised text: 
+For students transferring money, incoming wire transfers must be limited to the cost of tuition and fees charged to the student account for the current semester. Any excess funds from wire transfers will be held on the student account toward the following semester charges. Payment for Fall semester is due August 15.  Payment for Spring semester is due January 1.  
 
 8. Academic Calendar - remove first sentence
 
