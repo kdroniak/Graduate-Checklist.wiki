@@ -1,3 +1,5 @@
+**Grad Stag Day 'I cannot attend' - Does not get orientation email. 
+
 1. COMPLETE: emergency contact going to cell phone update 
 
 2. COMPLETE: children
@@ -19,4 +21,5 @@ For students transferring money, incoming wire transfers must be limited to the 
 
 8. COMPLETE: Academic Calendar - remove first sentence
 
-9. Health & Immunization - section header: 
+9. **INCOMPLETE: Health & Immunization - section header: **
+The State of Connecticut General Statutes Section 10a-155 and Fairfield require students to provide proof of immunity or screening against measles, mumps, rubella, varicella, meningitis and tuberculosis. Health insurance policy, and immunization forms and fact sheets can be found here.
