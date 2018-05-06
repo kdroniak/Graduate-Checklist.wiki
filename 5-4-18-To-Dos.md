@@ -6,6 +6,9 @@
 
 - Studemo - first/last name not populating, can't submit -- property first/last name cannot be null 
 
+- Academic Catalogs & Policies:  CHANGE TEXT TO: 
+Fairfield is home to five schools that offer a vast array of courses lead by a team of nationally and internationally recognized faculty. Learn more about the educational opportunities that await you in the College of Arts and Sciences, Charles F. Dolan School of Business, the Graduate School of Education and Allied Professions, The Marion Peckham Egan School of Nursing and Health Sciences, and the School of Engineering.
+
 
 **COMPLETE: **
 - children - last name added
