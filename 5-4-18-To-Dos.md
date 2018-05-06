@@ -1,17 +1,11 @@
 **INCOMPLETE: **
 
-. Add to stuinfo confirmation page: **
-If your information is not correct, please send an email to registrar@fairfield.edu with the correct information.
-*tried clearing cache for me, teddy, benjamin
+- Grad Stag Day Registration: pieragostini.tess - Stags2022 -- Did not check off after I registered. No email.  
 
-3. Studemo - first/last name not populating, can't submit -- property first/last name cannot be null 
+- Confirmation page only lists 3 attendees - I registered for 4 children but not shown on confirmation page. 
 
-4. Health & Immunization - section header: **
-The State of Connecticut General Statutes Section 10a-155 and Fairfield require students to provide proof of immunity or screening against measles, mumps, rubella, varicella, meningitis and tuberculosis. Health insurance policy, and immunization forms and fact sheets can be found here.
+- Studemo - first/last name not populating, can't submit -- property first/last name cannot be null 
 
-5. No email upon registering for Grad Stag Day.  
-
-6. Confirmation page only lists 3 attendees - I registered for 4 children but not shown on confirmation page. 
 
 **COMPLETE: **
 - children - last name added
@@ -25,3 +19,9 @@ New Student Guide** -- Change title to Graduate Student Life & Resources -- link
 Academic Calendar - remove first sentence
 
 Grad Stag Day 'I cannot attend' - Does not get orientation email
+
+Health & Immunization - section header: **
+The State of Connecticut General Statutes Section 10a-155 and Fairfield require students to provide proof of immunity or screening against measles, mumps, rubella, varicella, meningitis and tuberculosis. Health insurance policy, and immunization forms and fact sheets can be found here.
+
+If your information is not correct, please send an email to registrar@fairfield.edu with the correct information.
+*tried clearing cache for me, teddy, benjamin
