@@ -1,8 +1,11 @@
 **INCOMPLETE: **
 
-- Grad Stag Day Registration: pieragostini.tess - Stags2022 -- Did not check off after I registered. No email.  
+- Grad Stag Day Registration: 
+1. pieragostini.tess - Stags2022 -- Did not check off after I registered. No email.  
 
-- Confirmation page only lists 3 attendees - I registered for 4 children but not shown on confirmation page. 
+2. Confirmation page only lists 3 attendees - I registered for 4 children but not shown on confirmation page. 
+
+3. Confirmation page -- Remove Program code and replace with Program Description (full name)  -- code looks funny and students will not know what it means.  
 
 - Studemo - first/last name not populating, can't submit -- property first/last name cannot be null 
 
