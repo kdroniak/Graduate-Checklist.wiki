@@ -1,4 +1,5 @@
-section text:  
+**NEW Section text:  
+This section will help you gather important information about off-campus housing, dining, our StagBus (community transportation), parking, and more. 
 
 Meal Plan has a button to "Learn Details about the Meal Plans"
 
