@@ -1,15 +1,3 @@
-**INCOMPLETE: **
-
-- Grad Stag Day Registration: 
-1. pieragostini.tess and lo.serena (pw: Stags2022) -- Did not check off after I registered.  
-
-2. how does emergency contact get checked off?  
-
-- Academic Policies & Catalogs section - 
-CHANGE TEXT TO: 
-Fairfield is home to five schools that offer a vast array of courses lead by a team of nationally and internationally recognized faculty. Learn more about the educational opportunities that await you in the College of Arts and Sciences, Charles F. Dolan School of Business, the Graduate School of Education and Allied Professions, The Marion Peckham Egan School of Nursing and Health Sciences, and the School of Engineering.
-
-
 **COMPLETE: **
 - children - last name added
 - progress bar in academic & student life correct
@@ -42,3 +30,11 @@ Only lists 3 attendees for Tess - I registered for 4 children but not shown on c
 CONFIRMED GUEST(S) ATTENDING:
 11 111   22 222   33 333    444
 11 11   22 22   33 33   44 44
+
+
+- Grad Stag Day Registration: 
+1. pieragostini.tess and lo.serena (pw: Stags2022) -- Did not check off after I registered.  
+
+- Academic Policies & Catalogs section - 
+CHANGE TEXT TO: 
+Fairfield is home to five schools that offer a vast array of courses lead by a team of nationally and internationally recognized faculty. Learn more about the educational opportunities that await you in the College of Arts and Sciences, Charles F. Dolan School of Business, the Graduate School of Education and Allied Professions, The Marion Peckham Egan School of Nursing and Health Sciences, and the School of Engineering.
