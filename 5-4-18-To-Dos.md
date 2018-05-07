@@ -8,8 +8,6 @@ CONFIRMED GUEST(S) ATTENDING:
 11 111   22 222   33 333    444
 11 11   22 22   33 33   44 44
 
-3. Grad Stag Day - not checking off after refresh -- pieragostini.tess  Stags2022
-
 4. how does emergency contact get checked off?  
 
 - Academic Policies & Catalogs section - 
