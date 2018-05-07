@@ -8,8 +8,6 @@
 
 3. Confirmation page -- Remove Program code and replace with Program Description (full name)  -- code looks funny and students will not know what it means.  
 
-- Studemo - first/last name not populating, can't submit -- property first/last name cannot be null 
-
 - Academic Policies & Catalogs section - 
 CHANGE TEXT TO: 
 Fairfield is home to five schools that offer a vast array of courses lead by a team of nationally and internationally recognized faculty. Learn more about the educational opportunities that await you in the College of Arts and Sciences, Charles F. Dolan School of Business, the Graduate School of Education and Allied Professions, The Marion Peckham Egan School of Nursing and Health Sciences, and the School of Engineering.
@@ -33,3 +31,7 @@ The State of Connecticut General Statutes Section 10a-155 and Fairfield require 
 
 If your information is not correct, please send an email to registrar@fairfield.edu with the correct information.
 *tried clearing cache for me, teddy, benjamin
+
+Studemo - first/last name not populating, can't submit -- property first/last name cannot be null 
+
+Registration page -- Remove major/Program code and replace with Description (full name)  -- code looks funny and students will not know what it means.  
