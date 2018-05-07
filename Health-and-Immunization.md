@@ -1,3 +1,6 @@
+SECTION and PAGE TEXT:
+The State of Connecticut General Statutes Section 10a-155 and Fairfield require students to provide proof of immunity or screening against measles, mumps, rubella, varicella, meningitis and tuberculosis. Health insurance policy, and immunization forms and fact sheets can be found here.
+
 IMMUNIZATION/Student Medical Report:
 Students are required to submit a confidential health history and to document proof of immunizations which are required by Connecticut State law. Mandated immunization requirements are strictly enforced. Students may not move into a residence hall or begin classes until all immunization requirements are met. The Student Health Center strongly recommends a pre-college physical exam. However, the Student Health Center requests that all students submit their health history and proof of immunizations (documented on the Student Medical Report Form) by the deadline. Students may mail in their physical exam documentation at a later date if necessary.
 
