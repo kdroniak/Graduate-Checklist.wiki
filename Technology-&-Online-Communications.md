@@ -1,3 +1,5 @@
+*Register Your Computer -- DEADLINE - prior to start of classes
+
 * Register Your Computer: 
 Network Registration is required for full access to the university network. To successfully register a computer to the network, Fairfield requires that all Apple and Windows computers have the latest operating system updates as well as antivirus software installed that is also up-to-date. Computers will fail the registration test if they are not up-to-date and protected. 
 
