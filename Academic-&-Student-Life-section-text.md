@@ -1,0 +1,1 @@
+At Fairfield, we believe that how you learn is just as important as what you learn. Our curriculum is designed to help you do just that — to learn in an engaging, interactive, and diverse academic atmosphere. In this section, you will sign the honor code, read more about the student handbook, academic policies, academic integrity, and more.
