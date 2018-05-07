@@ -1,7 +1,7 @@
 **INCOMPLETE: **
 
 - Grad Stag Day Registration: 
-1. pieragostini.tess and lo.serena (pw: Stags2022) -- Did not check off after I registered. No email.  
+1. pieragostini.tess and lo.serena (pw: Stags2022) -- Did not check off after I registered.  
 
 2. Confirmation email: 
 CONFIRMED GUEST(S) ATTENDING:
