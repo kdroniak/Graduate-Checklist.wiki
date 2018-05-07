@@ -8,6 +8,8 @@ CONFIRMED GUEST(S) ATTENDING:
 11 111   22 222   33 333    444
 11 11   22 22   33 33   44 44
 
+3. Grad Stag Day - not checking off after refresh -- pieragostini.tess  Stags2022
+
 - Academic Policies & Catalogs section - 
 CHANGE TEXT TO: 
 Fairfield is home to five schools that offer a vast array of courses lead by a team of nationally and internationally recognized faculty. Learn more about the educational opportunities that await you in the College of Arts and Sciences, Charles F. Dolan School of Business, the Graduate School of Education and Allied Professions, The Marion Peckham Egan School of Nursing and Health Sciences, and the School of Engineering.
