@@ -3,12 +3,7 @@
 - Grad Stag Day Registration: 
 1. pieragostini.tess and lo.serena (pw: Stags2022) -- Did not check off after I registered.  
 
-2. Confirmation email: 
-CONFIRMED GUEST(S) ATTENDING:
-11 111   22 222   33 333    444
-11 11   22 22   33 33   44 44
-
-4. how does emergency contact get checked off?  
+2. how does emergency contact get checked off?  
 
 - Academic Policies & Catalogs section - 
 CHANGE TEXT TO: 
@@ -41,3 +36,9 @@ Registration page -- Remove major/Program code and replace with Description (ful
  Confirmation page:
 Only lists 3 attendees for Tess - I registered for 4 children but not shown on confirmation page. 
 (I registered 1 adult and 1 child for serena and it showed on the confirmation page -- only a higher number of children did not show for Tess)
+
+
+2. Confirmation email: 
+CONFIRMED GUEST(S) ATTENDING:
+11 111   22 222   33 333    444
+11 11   22 22   33 33   44 44
