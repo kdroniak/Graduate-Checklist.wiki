@@ -3,10 +3,14 @@
 - Grad Stag Day Registration: 
 1. pieragostini.tess and lo.serena (pw: Stags2022) -- Did not check off after I registered. No email.  
 
-2. Confirmation page only lists 3 attendees for Tess - I registered for 4 children but not shown on confirmation page. 
+2. Confirmation page:
+Only lists 3 attendees for Tess - I registered for 4 children but not shown on confirmation page. 
 (I registered 1 adult and 1 child for serena and it showed on the confirmation page -- only a higher number of children did not show for Tess)
 
-3. Confirmation page -- Remove Program code and replace with Program Description (full name)  -- code looks funny and students will not know what it means.  
+3. Confirmation email: 
+CONFIRMED GUEST(S) ATTENDING:
+11 111   22 222   33 333    444
+11 11   22 22   33 33   44 44
 
 - Academic Policies & Catalogs section - 
 CHANGE TEXT TO: 
